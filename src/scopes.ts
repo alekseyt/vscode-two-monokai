@@ -17,6 +17,8 @@ export const KEYWORDS = [
   "storage.type.enum", // enum, enum class
   "storage.type.namespace", // don't ask me
   "storage.type.template", // sigh, "template <typename T> ..."
+  // too modern C++
+  "variable.other.unknown.import.cpp", // import in "import std"
   // typescript
   "storage.type.function.arrow.ts", // "=>"
   "storage.type.property.ts", // "get"

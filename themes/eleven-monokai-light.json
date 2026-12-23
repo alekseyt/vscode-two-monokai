@@ -60,6 +60,7 @@
         "storage.type.enum",
         "storage.type.namespace",
         "storage.type.template",
+        "variable.other.unknown.import.cpp",
         "storage.type.function.arrow.ts",
         "storage.type.property.ts",
         "storage.type.interface.ts",
